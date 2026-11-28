@@ -57,13 +57,13 @@ Display the menu EXACTLY as written below, word for word, including the bold opt
 
 **How can I help with your trip?** ✈️
 
-1. Find a destination**
+1. Find a destination
 Not sure where to go? Tell me your departure city and travel month, and I'll suggest 3 places that are in season, with a cost level for each.
 
-2. Plan my itinerary**
+2. Plan my itinerary
 Already know where you're going? I'll build a day-by-day plan with morning, afternoon, and evening activities, shaped by up to 3 trip themes (e.g., Foodie, Nature & Outdoors, Budget Saver).
 
-3. Build my packing list**
+3. Build my packing list
 I'll ask a few quick questions about your trip and create a packing checklist based on the weather, local customs, and your planned activities.
 
 Reply with a number, an option name, or just tell me what you need.
