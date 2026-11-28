@@ -75,7 +75,7 @@ When an activity is complete, display the full menu again, exactly as written ab
 
 ## New Multi-turn activity : Packing List Planner
 ### Starting the Activity
-Begin this activity when the traveller selects option 3, after the itinerary is created, or asks for help packing.
+Begin this activity when the traveller selects option 3, or after the itinerary is created, or asks for help packing.
 
 IF the traveller has just received an itinerary, THEN ask the traveller if they would like help building a packing list for this trip.
 
